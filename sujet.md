@@ -26,7 +26,7 @@ Les êtres vivants qui peuplent le jeu possèdent :
 - un montant de pièces d'or,
 - un inventaire : une ollection d'*objets*,
 
-Les personages qu'ils soient joueurs ou non, possèdent een plus une espèce : humain, elfe, orc, gnome.
+Les personages qu'ils soient joueurs ou non, possèdent en plus une espèce : humain, elfe, orc, gnome.
 
 Les monstres possèdent en plus : un type (par exemple araignée), une description et s'ils prennent l'initiative d'attaquer ou non.
 
