@@ -73,7 +73,7 @@ Le code doit être fourni dans un ou plusieurs fichiers texte suffixés par `.gr
 
 ### Question 2
 
-Écrire des requêtes qui permettront de tester es types et les mutations définis à la question précédente lorsqui'ils auront été implémentées.
+Écrire des requêtes qui permettront de tester les types et les mutations définis à la question précédente lorsqui'ils auront été implémentées.
 Veiller à couvrir le plus exhaustivement possible les types, les mutations et leurs champs.
 Nommer les requêtes de manière explicite pour faciliter leur identification.
 Le code doit être fourni dans un ou plusieurs fichiers texte suffixés par `.graphql`.
