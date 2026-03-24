@@ -1,0 +1,18 @@
+query ObtenirLieu($id: ID!) {
+  lieu(id: $id) {
+    id
+    nom
+    description
+
+    passages {
+      id
+      description
+      libre
+      destination {
+        id
+        nom
+        description
+      }
+    }
+  }       
+}

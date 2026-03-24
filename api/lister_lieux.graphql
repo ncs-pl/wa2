@@ -1,0 +1,8 @@
+# Liste minimale de tous les lieux
+query ListerTousLesLieux {
+  lieux {
+    id
+    nom
+    description
+  }
+}

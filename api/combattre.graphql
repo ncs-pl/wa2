@@ -1,0 +1,8 @@
+mutation CombattreEnnemi($ennemyId: ID!) {
+  combattre(ennemi: $ennemyId) {
+    victoire
+    description
+    experience
+    or
+  }
+}

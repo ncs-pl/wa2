@@ -1,0 +1,21 @@
+query ObtenirPNJ($id: ID!) {
+  pnj(id: $id) {
+    id
+    nom
+    vie
+    courage
+    intelligence
+    charisme
+    adresse
+    puissance
+    experience
+    or
+    espece
+    lieu { id nom }
+    inventaire {
+      ... on Arme        { id nom minimum maximum }
+      ... on Armure      { id nom protection }
+      ... on ObjetQuete  { id nom description }
+    }
+  }
+}

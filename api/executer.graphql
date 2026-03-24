@@ -1,0 +1,28 @@
+mutation ExecuterAction($declencheur: String!) {
+  executer(declencheur: $declencheur) {
+    id
+    nom
+    vie
+    or
+    experience
+    inventaire {
+      ... on Arme        { id nom minimum maximum }
+      ... on Armure      { id nom protection }
+      ... on ObjetQuete  { id nom description }
+    }
+    lieu {
+      id
+      nom
+      passages {
+        id
+        description
+        libre
+        destination { id nom }
+      }
+      monstres { id nom vie type initiative }
+      personnages {
+        ... on PNJ { id nom espece }
+      }
+    }
+  }
+}

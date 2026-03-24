@@ -1,0 +1,7 @@
+query ObtenirObjet($id: ID!) {
+  objet(id: $id) {
+    ... on Arme        { id nom minimum maximum }
+    ... on Armure      { id nom protection }
+    ... on ObjetQuete  { id nom description }
+  }
+}

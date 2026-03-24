@@ -1,0 +1,23 @@
+query ObtenirMonstre($id: ID!) {
+  monstre(id: $id) {
+    id
+    nom
+    vie
+    courage
+    intelligence
+    charisme
+    adresse
+    puissance
+    experience
+    or
+    type
+    description
+    initiative
+    lieu { id nom }
+    inventaire {
+      ... on Arme        { id nom minimum maximum }
+      ... on Armure      { id nom protection }
+      ... on ObjetQuete  { id nom description }
+    }
+  }
+}

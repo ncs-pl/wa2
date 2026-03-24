@@ -1,0 +1,7 @@
+mutation SeDeplacer($passage: ID!) {
+  deplacer(id: $passage) {
+    id
+    nom
+    description
+  }
+}

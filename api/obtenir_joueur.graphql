@@ -1,0 +1,20 @@
+# Profil du joueur (caractéristiques)
+query ObtenirJoueur {
+  joueur {
+    id
+    nom
+    vie
+    courage
+    intelligence
+    charisme
+    adresse
+    puissance
+    experience
+    or
+    espece
+    lieu {
+      id
+      nom
+    }
+  }
+}
