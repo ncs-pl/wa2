@@ -1,0 +1,10 @@
+{
+  "data": {
+    "combattre": {
+      "victoire": true,
+      "description": "Vous portez un coup fatal à l'araignée géante.",
+      "experience": 120,
+      "or": 35
+    }
+  }
+}

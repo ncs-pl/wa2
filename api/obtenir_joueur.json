@@ -1,0 +1,21 @@
+{
+  "data": {
+    "joueur": {
+      "id": "1",
+      "nom": "Emmanuel",
+      "vie": 85,
+      "courage": 72,
+      "intelligence": 45,
+      "charisme": 38,
+      "adresse": 61,
+      "puissance": 80,
+      "experience": 340,
+      "or": 150,
+      "espece": "HUMAIN",
+      "lieu": {
+        "id": "7",
+        "nom": "Salle du trésor"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "data": {
+    "pnj": {
+      "id": "44",
+      "nom": "Manuel",
+      "vie": 120,
+      "courage": 48,
+      "intelligence": 67,
+      "charisme": 74,
+      "adresse": 52,
+      "puissance": 29,
+      "experience": 3400,
+      "or": 215,
+      "espece": "HUMAIN",
+      "lieu": {
+        "id": "2",
+        "nom": "Ville de départ"
+      },
+      "inventaire": []
+    }
+  }
+}

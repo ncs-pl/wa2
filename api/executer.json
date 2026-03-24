@@ -1,0 +1,53 @@
+{
+  "data": {
+    "executer": {
+      "id": "1",
+      "nom": "Emmanuel",
+      "vie": 85,
+      "or": 150,
+      "experience": 340,
+      "inventaire": [
+        {
+          "id": "101",
+          "nom": "Épée",
+          "minimum": 8,
+          "maximum": 20
+        }
+      ],
+      "lieu": {
+        "id": "7",
+        "nom": "Salle du trésor",
+        "passages": [
+          {
+            "id": "201",
+            "description": "Une lourde porte en fer.",
+            "libre": true,
+            "destination": {
+              "id": "6",
+              "nom": "Couloir"
+            }
+          },
+          {
+            "id": "202",
+            "description": "Une trappe cachée sous un tapis.",
+            "libre": false,
+            "destination": {
+              "id": "12",
+              "nom": "Passage secret"
+            }
+          }
+        ],
+        "monstres": [
+          {
+            "id": "301",
+            "nom": "Araignée",
+            "vie": 30,
+            "type": "ARAIGNEE",
+            "initiative": false
+          }
+        ],
+        "personnages": []
+      }
+    }
+  }
+}

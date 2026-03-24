@@ -1,0 +1,21 @@
+{
+  "data": {
+    "joueur": {
+      "id": "1",
+      "nom": "Emmanuel",
+      "inventaire": [
+        {
+          "id": "101",
+          "nom": "Épée",
+          "minimum": 8,
+          "maximum": 20
+        },
+        {
+          "id": "102",
+          "nom": "Armure en or",
+          "protection": 12
+        }
+      ]
+    }
+  }
+}

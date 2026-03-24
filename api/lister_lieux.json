@@ -1,0 +1,21 @@
+{
+  "data": {
+    "lieux": [
+      {
+        "id": "1",
+        "nom": "Taverne",
+        "description": "Une taverne bruyante."
+      },
+      {
+        "id": "2",
+        "nom": "Marché",
+        "description": "Une rue animée."
+      },
+      {
+        "id": "3",
+        "nom": "Porte de la ville",
+        "description": "L'entrée principale de la ville."
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "lieu": {
+      "id": "7",
+      "nom": "Salle du trésor",
+      "description": "Une pièce remplie d'or.",
+      "passages": [
+        {
+          "id": "201",
+          "description": "Une porte en fer.",
+          "libre": true,
+          "destination": {
+            "id": "6",
+            "nom": "Couloir des gardes",
+            "description": "Un long couloir."
+          }
+        },
+        {
+          "id": "202",
+          "description": "Une trappe cachée sous un tapis.",
+          "libre": false,
+          "destination": {
+            "id": "12",
+            "nom": "Passage secret",
+            "description": "Une cave."
+          }
+        }
+      ]
+    }
+  }
+}

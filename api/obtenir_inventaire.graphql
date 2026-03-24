@@ -1,4 +1,4 @@
-query ObtenirInventaireJoueur {
+query ObtenirInventaire {
   joueur {
     id
     nom

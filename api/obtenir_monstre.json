@@ -1,0 +1,24 @@
+{
+  "data": {
+    "monstre": {
+      "id": "24",
+      "nom": "Vieux Zombie",
+      "vie": 1850,
+      "courage": 72,
+      "intelligence": 38,
+      "charisme": 15,
+      "adresse": 41,
+      "puissance": 93,
+      "experience": 12000,
+      "or": 540,
+      "type": "ZOMBIE",
+      "description": "Un zombie ancien vivant dans la montagne.",
+      "initiative": false,
+      "lieu": {
+        "id": "77",
+        "nom": "Montagne"
+      },
+      "inventaire": []
+    }
+  }
+}
