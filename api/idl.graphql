@@ -72,7 +72,7 @@ type PNJ implements Personnage & EtreVivant {
   or: Int!
   inventaire: [Objet!]!
   espece: Espece!
-  lieu: Lieu
+  lieu: Lieu!
 }
 
 type Monstre implements EtreVivant {
@@ -90,7 +90,7 @@ type Monstre implements EtreVivant {
   type: TypeMonstre!
   description: String!
   initiative: Boolean!
-  lieu: Lieu
+  lieu: Lieu!
 }
 
 ### OBJETS ###
